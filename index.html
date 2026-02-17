@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sensi Fantasmagórica PRO MAX</title>
+  
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: linear-gradient(135deg, #000000, #2a003f);
+      color: white;
+      text-align: center;
+    }
+    
+    .container {
+      margin-top: 60px;
+    }
+    
+    h1 {
+      font-size: 38px;
+      text-shadow: 0 0 20px purple;
+    }
+    
+    .card {
+      background: rgba(0, 0, 0, 0.6);
+      border: 2px solid purple;
+      border-radius: 15px;
+      padding: 25px;
+      margin: 20px auto;
+      width: 350px;
+      box-shadow: 0 0 25px purple;
+    }
+    
+    button {
+      background: purple;
+      color: white;
+      border: none;
+      padding: 12px 20px;
+      border-radius: 10px;
+      cursor: pointer;
+      font-size: 16px;
+      margin-top: 10px;
+      transition: 0.3s;
+    }
+    
+    button:hover {
+      background: #b300ff;
+      box-shadow: 0 0 15px #b300ff;
+    }
+    
+    input {
+      padding: 10px;
+      width: 80%;
+      border-radius: 8px;
+      border: none;
+      margin-top: 10px;
+    }
+    
+    .resultado {
+      margin-top: 15px;
+      font-size: 14px;
+      color: #d580ff;
+      text-align: left;
+    }
+    
+    .planos {
+      margin-top: 40px;
+      font-size: 18px;
+      text-shadow: 0 0 10px purple;
+    }
+    
+    .aviso {
+      margin-top: 15px;
+      font-size: 16px;
+      color: #ff99ff;
+      font-weight: bold;
+      text-shadow: 0 0 15px #ff00ff;
+    }
+  </style>
+</head>
+
+<body>
+  
+  <div class="container">
+    <h1>SENSI FANTASMAGÓRICA 👻🔥</h1>
+    
+    <!-- Sensi Android -->
+    <div class="card">
+      <h2>Sensi para seu Celular</h2>
+      <input type="text" id="modelo" placeholder="Digite o modelo do seu celular">
+      <br>
+      <button onclick="gerarSensi()">Gerar Sensi</button>
+      <div class="resultado" id="resultado1"></div>
+    </div>
+    
+    <!-- Sensi iPhone -->
+    <div class="card">
+      <h2>Sensi para iPhone 🍎</h2>
+      <input type="text" id="iphoneModelo" placeholder="Digite o modelo do iPhone (ex: 11, 12 Pro, 13)">
+      <br>
+      <button onclick="gerarSensiIOS()">Gerar Sensi iOS</button>
+      <div class="resultado" id="resultado2"></div>
+    </div>
+    
+    <!-- Planos -->
+    <div class="planos">
+      <p>1: SENSI FANTASMAGORICA PLUS (semanal)</p>
+      <p>2: SENSI FANTASMAGORICA (mensal)</p>
+      <p>3: SENSI FANTASMAGORICA (ANAL) ZOAS KKK (PRA SEMPRE)</p>
+    </div>
+    
+    <!-- Aviso -->
+    <div class="aviso">
+      PARA ADQUIRIR A SENSI PLUS VEM PV @fantasmasensi8
+    </div>
+    
+  </div>
+  
+  <script>
+    function numeroAleatorio() {
+      return Math.floor(Math.random() * 201);
+    }
+    
+    function gerarSensi() {
+      let modelo = document.getElementById("modelo").value;
+      
+      if (modelo === "") {
+        alert("Digite o modelo do celular!");
+        return;
+      }
+      
+      let dpi = Math.floor(Math.random() * (600 - 300) + 300);
+      let tamanhoBotao = Math.floor(Math.random() * (120 - 60) + 60);
+      
+      document.getElementById("resultado1").innerHTML =
+        "📱 Modelo: " + modelo + "<br><br>" +
+        "🎯 Geral: " + numeroAleatorio() + "<br>" +
+        "🔴 Red Dot: " + numeroAleatorio() + "<br>" +
+        "🔭 Mira 2x: " + numeroAleatorio() + "<br>" +
+        "🎯 Mira 4x: " + numeroAleatorio() + "<br>" +
+        "💥 AWM: " + numeroAleatorio() + "<br>" +
+        "👀 Olhadinha: " + numeroAleatorio() + "<br><br>" +
+        "📊 DPI Precisa: " + dpi + "<br>" +
+        "🔘 Tamanho do Botão: " + tamanhoBotao + "%<br><br>" +
+        "🔥 Sensi Gerada!";
+    }
+    
+    function gerarSensiIOS() {
+      let iphone = document.getElementById("iphoneModelo").value;
+      
+      if (iphone === "") {
+        alert("Digite o modelo do iPhone!");
+        return;
+      }
+      
+      let tamanhoBotao = Math.floor(Math.random() * (110 - 70) + 70);
+      let ciclo = Math.floor(Math.random() * 10) + 1;
+      
+      document.getElementById("resultado2").innerHTML =
+        "🍎 iPhone: " + iphone + "<br><br>" +
+        "🎯 Geral: " + numeroAleatorio() + "<br>" +
+        "🔴 Red Dot: " + numeroAleatorio() + "<br>" +
+        "🔭 Mira 2x: " + numeroAleatorio() + "<br>" +
+        "🎯 Mira 4x: " + numeroAleatorio() + "<br>" +
+        "💥 AWM: " + numeroAleatorio() + "<br>" +
+        "👀 Olhadinha: " + numeroAleatorio() + "<br><br>" +
+        "🔘 Tamanho do Botão: " + tamanhoBotao + "%<br>" +
+        "⚙️ Ciclo: " + ciclo + "<br><br>" +
+        "✨ Sensi iOS Gerada!";
+    }
+  </script>
+  
+</body>
+
+</html>
